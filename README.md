@@ -35,7 +35,7 @@
 
 **Application Tracking System**, vatandaşların resmi başvurularını dijital ortamda iletmelerini ve memurlerin bu başvuruları merkezi bir panelden yönetmelerini sağlayan bir web uygulamasıdır.
 
-Sistem iki farklı kullanıcı rolüne sahiptir:
+Sistem iki farklı kullanıcı rolüne sahiptir :
 
 | Rol | Yetki Kapsamı |
 |---|---|
